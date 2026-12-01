@@ -1,0 +1,4 @@
+audio_2.zip: PDF pages 43 to 68 (printed page = PDF page - 5)
+PDF pages: 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68
+Files: n043.mp3, n044.mp3, n045.mp3, n046.mp3, n047.mp3, n048.mp3, n049.mp3, n050.mp3, n051.mp3, n052.mp3, n053.mp3, n054.mp3, n055.mp3, n056.mp3, n057.mp3, n058.mp3, n059.mp3, n060.mp3, n061.mp3, n062.mp3, n063.mp3, n064.mp3, n065.mp3, n066.mp3, n067.mp3, n068.mp3
+Unzip this over the viewer folder (keeps audio/), then open index.html.

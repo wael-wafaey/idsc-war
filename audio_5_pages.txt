@@ -1,0 +1,4 @@
+audio_5.zip: PDF pages 142 to 171 (printed page = PDF page - 5)
+PDF pages: 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171
+Files: n142.mp3, n143.mp3, n144.mp3, n145.mp3, n146.mp3, n147.mp3, n148.mp3, n149.mp3, n150.mp3, n151.mp3, n152.mp3, n153.mp3, n154.mp3, n155.mp3, n156.mp3, n157.mp3, n158.mp3, n159.mp3, n160.mp3, n161.mp3, n162.mp3, n163.mp3, n164.mp3, n165.mp3, n166.mp3, n167.mp3, n168.mp3, n169.mp3, n170.mp3, n171.mp3
+Unzip this over the viewer folder (keeps audio/), then open index.html.

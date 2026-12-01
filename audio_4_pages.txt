@@ -1,0 +1,4 @@
+audio_4.zip: PDF pages 105 to 141 (printed page = PDF page - 5)
+PDF pages: 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141
+Files: n105.mp3, n106.mp3, n107.mp3, n108.mp3, n109.mp3, n110.mp3, n111.mp3, n112.mp3, n113.mp3, n114.mp3, n115.mp3, n116.mp3, n117.mp3, n118.mp3, n119.mp3, n120.mp3, n121.mp3, n122.mp3, n123.mp3, n124.mp3, n125.mp3, n126.mp3, n127.mp3, n128.mp3, n129.mp3, n130.mp3, n131.mp3, n132.mp3, n133.mp3, n134.mp3, n135.mp3, n136.mp3, n137.mp3, n138.mp3, n139.mp3, n140.mp3, n141.mp3
+Unzip this over the viewer folder (keeps audio/), then open index.html.
